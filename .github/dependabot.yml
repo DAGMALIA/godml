@@ -15,6 +15,12 @@ updates:
       - python
     commit-message:
       prefix: "deps(python)"
+    ignore:
+      # F4-12: sagemaker 3.x changes the SDK APIs the SageMaker provider uses
+      # (processing, workflow, estimators). The major upgrade is done, and this
+      # ignore removed, in plan task F4-12.
+      - dependency-name: "sagemaker"
+        update-types: ["version-update:semver-major"]
     groups:
       # Batch minor/patch updates to reduce PR noise
       minor-and-patch:
