@@ -279,7 +279,7 @@ Cada fix lleva primero un test que reproduce el bug.
 - **F4-09** ⬜ LSTM movido a `train-dl`; eliminar `run_pipeline.py` muerto
 - **F4-10** ⬜ Compatibilidad con scikit-learn 1.8 (`multi_class` retirado)
 - **F4-11** ⬜ `tune_model` con columnas de texto: codificarlas (o usar el Pipeline de F4-02) en lugar de fallar en todos los fits
-- **F4-12** ⬜ Migrar el extra `sagemaker` a 3.x (≥3.8.0): adaptar el provider (`processing`, `workflow`, estimadores `SKLearn`/`XGBoost`, `image_uris`) y quitar de `.safety-policy.yml`/SECURITY.md el ignore `SFTY-20260305-71051` (vence 2027-01-23)
+- **F4-12** ⬜ Migrar el extra `sagemaker` a 3.x (≥3.8.0): adaptar el provider (`processing`, `workflow`, estimadores `SKLearn`/`XGBoost`, `image_uris`) y quitar de `.safety-policy.yml`/SECURITY.md el ignore `SFTY-20260305-71051` (vence 2027-01-23); quitar también el `ignore` de sagemaker major en `.github/dependabot.yml`
 
 ### F5 — Pilar Serve (2.0.0b1)
 
