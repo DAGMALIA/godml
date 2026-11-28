@@ -14,7 +14,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   SHA-256 digest; metric thresholds look like `">= 0.80"`; serving variant
   weights add up to 100. Its JSON Schema is published in
   `schemas/godml-v2.json` (regenerate with `python -m godml.core.spec`).
-  Loading `godml.yml` files in v2 comes with the unified loader.
+- `godml.core.loader.load_spec` loads a spec v2 file (or its model
+  directory) and inherits from a central models repository:
+  `godml.defaults.yaml` at the repository root, then
+  `teams/<team>.defaults.yaml` (team from `metadata.tags.team`), then the
+  model's `godml.yaml`. Mappings merge key by key; lists and values from the
+  more specific file replace the inherited ones; `${VAR}` is resolved after
+  merging. `godml run` does not run spec v2 files yet.
 
 ### Changed
 
